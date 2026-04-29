@@ -1,0 +1,180 @@
+{
+    "servicenow_incidents": [
+        "INC0010034",
+        "INC0010038",
+        "INC0010035",
+        "INC0010037",
+        "INC0010039",
+        "INC0010041",
+        "INC0010040",
+        "INC0010042",
+        "INC0010036",
+        "INC0010043"
+    ],
+    "jira_issues": [
+        "KAN-42",
+        "KAN-46",
+        "KAN-43",
+        "KAN-45",
+        "KAN-47",
+        "KAN-49",
+        "KAN-48",
+        "KAN-50",
+        "KAN-44",
+        "KAN-51"
+    ],
+    "azure_work_items": [
+        "36",
+        "40",
+        "37",
+        "39",
+        "41",
+        "43",
+        "42",
+        "44",
+        "38",
+        "45"
+    ],
+    "incidents": [
+        {
+            "id": "INC001",
+            "title": "Database connection timeout on prod-db-01",
+            "description": "Production database is unreachable due to timeout",
+            "reported_by": "admin@example.com",
+            "timestamp": "2024-01-01 10:00:00+00:00",
+            "assigned_team": "Network Team",
+            "severity": "critical",
+            "ticket_ids": {
+                "jira": "KAN-42",
+                "azure": "36",
+                "snow": "INC0010034"
+            }
+        },
+        {
+            "id": "INC005",
+            "title": "Ransomware signature detected on workstation",
+            "description": "Security tool detected ransomware activity on employee system",
+            "reported_by": "soc@example.com",
+            "timestamp": "2024-01-01 14:00:00+00:00",
+            "assigned_team": "Security Team",
+            "severity": "critical",
+            "ticket_ids": {
+                "jira": "KAN-46",
+                "azure": "40",
+                "snow": "INC0010038"
+            }
+        },
+        {
+            "id": "INC002",
+            "title": "Suspicious login attempts from unknown IP",
+            "description": "Multiple unauthorized login attempts detected",
+            "reported_by": "security@example.com",
+            "timestamp": "2024-01-01 11:00:00+00:00",
+            "assigned_team": "Security Team",
+            "severity": "high",
+            "ticket_ids": {
+                "jira": "KAN-43",
+                "azure": "37",
+                "snow": "INC0010035"
+            }
+        },
+        {
+            "id": "INC004",
+            "title": "Firewall rule blocking API traffic",
+            "description": "API requests are failing because firewall rule is blocking traffic",
+            "reported_by": "network@example.com",
+            "timestamp": "2024-01-01 13:00:00+00:00",
+            "assigned_team": "Network Team",
+            "severity": "high",
+            "ticket_ids": {
+                "jira": "KAN-45",
+                "azure": "39",
+                "snow": "INC0010037"
+            }
+        },
+        {
+            "id": "INC006",
+            "title": "Payment gateway returned HTTP 503",
+            "description": "Payment service is unavailable for users during checkout",
+            "reported_by": "support@example.com",
+            "timestamp": "2024-01-01 15:00:00+00:00",
+            "assigned_team": "Application Team",
+            "severity": "high",
+            "ticket_ids": {
+                "jira": "KAN-47",
+                "azure": "41",
+                "snow": "INC0010039"
+            }
+        },
+        {
+            "id": "INC008",
+            "title": "Phishing email campaign targeting employees",
+            "description": "Multiple employees received suspicious phishing emails",
+            "reported_by": "hr@example.com",
+            "timestamp": "2024-01-01 17:00:00+00:00",
+            "assigned_team": "Security Team",
+            "severity": "high",
+            "ticket_ids": {
+                "jira": "KAN-49",
+                "azure": "43",
+                "snow": "INC0010041"
+            }
+        },
+        {
+            "id": "INC007",
+            "title": "VLAN 30 intermittent packet loss",
+            "description": "Users are reporting slow network due to intermittent packet loss",
+            "reported_by": "infra@example.com",
+            "timestamp": "2024-01-01 16:00:00+00:00",
+            "assigned_team": "Network Team",
+            "severity": "medium",
+            "ticket_ids": {
+                "jira": "KAN-48",
+                "azure": "42",
+                "snow": "INC0010040"
+            }
+        },
+        {
+            "id": "INC009",
+            "title": "API response slow",
+            "description": "API response latency is exceeding 4 seconds",
+            "reported_by": "monitoring@example.com",
+            "timestamp": "2024-01-01 18:00:00+00:00",
+            "assigned_team": "Application Team",
+            "severity": "medium",
+            "ticket_ids": {
+                "jira": "KAN-50",
+                "azure": "44",
+                "snow": "INC0010042"
+            }
+        },
+        {
+            "id": "INC003",
+            "title": "Checkout service returning NullPointerException",
+            "description": "Application error occurred in checkout service",
+            "reported_by": "dev@example.com",
+            "timestamp": "2024-01-01 12:00:00+00:00",
+            "assigned_team": "Application Team",
+            "severity": "low",
+            "ticket_ids": {
+                "jira": "KAN-44",
+                "azure": "38",
+                "snow": "INC0010036"
+            }
+        },
+        {
+            "id": "INC010",
+            "title": "Login page error",
+            "description": "Users are getting application error while logging in",
+            "reported_by": "qa@example.com",
+            "timestamp": "2024-01-01 19:00:00+00:00",
+            "assigned_team": "Application Team",
+            "severity": "low",
+            "ticket_ids": {
+                "jira": "KAN-51",
+                "azure": "45",
+                "snow": "INC0010043"
+            }
+        }
+    ]
+}

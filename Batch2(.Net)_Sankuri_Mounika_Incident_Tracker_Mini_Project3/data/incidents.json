@@ -1,0 +1,82 @@
+[
+  {
+    "id": "INC001",
+    "title": "Database connection timeout on prod-db-01",
+    "description": "Production database is unreachable due to timeout",
+    "reported_by": "admin@example.com",
+    "timestamp": "2024-01-01T10:00:00Z",
+    "assigned_team": "Network Team"
+  },
+  {
+    "id": "INC002",
+    "title": "Suspicious login attempts from unknown IP",
+    "description": "Multiple unauthorized login attempts detected",
+    "reported_by": "security@example.com",
+    "timestamp": "2024-01-01T11:00:00Z",
+    "assigned_team": "Security Team"
+  },
+  {
+    "id": "INC003",
+    "title": "Checkout service returning NullPointerException",
+    "description": "Application error occurred in checkout service",
+    "reported_by": "dev@example.com",
+    "timestamp": "2024-01-01T12:00:00Z",
+    "assigned_team": "Application Team"
+  },
+  {
+    "id": "INC004",
+    "title": "Firewall rule blocking API traffic",
+    "description": "API requests are failing because firewall rule is blocking traffic",
+    "reported_by": "network@example.com",
+    "timestamp": "2024-01-01T13:00:00Z",
+    "assigned_team": "Network Team"
+  },
+  {
+    "id": "INC005",
+    "title": "Ransomware signature detected on workstation",
+    "description": "Security tool detected ransomware activity on employee system",
+    "reported_by": "soc@example.com",
+    "timestamp": "2024-01-01T14:00:00Z",
+    "assigned_team": "Security Team"
+  },
+  {
+    "id": "INC006",
+    "title": "Payment gateway returned HTTP 503",
+    "description": "Payment service is unavailable for users during checkout",
+    "reported_by": "support@example.com",
+    "timestamp": "2024-01-01T15:00:00Z",
+    "assigned_team": "Application Team"
+  },
+  {
+    "id": "INC007",
+    "title": "VLAN 30 intermittent packet loss",
+    "description": "Users are reporting slow network due to intermittent packet loss",
+    "reported_by": "infra@example.com",
+    "timestamp": "2024-01-01T16:00:00Z",
+    "assigned_team": "Network Team"
+  },
+  {
+    "id": "INC008",
+    "title": "Phishing email campaign targeting employees",
+    "description": "Multiple employees received suspicious phishing emails",
+    "reported_by": "hr@example.com",
+    "timestamp": "2024-01-01T17:00:00Z",
+    "assigned_team": "Security Team"
+  },
+  {
+    "id": "INC009",
+    "title": "API response slow",
+    "description": "API response latency is exceeding 4 seconds",
+    "reported_by": "monitoring@example.com",
+    "timestamp": "2024-01-01T18:00:00Z",
+    "assigned_team": "Application Team"
+  },
+  {
+    "id": "INC010",
+    "title": "Login page error",
+    "description": "Users are getting application error while logging in",
+    "reported_by": "qa@example.com",
+    "timestamp": "2024-01-01T19:00:00Z",
+    "assigned_team": "Application Team"
+  }
+]
